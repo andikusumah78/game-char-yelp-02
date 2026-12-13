@@ -11,6 +11,7 @@ LINE = (
 assert 1 <= len(LINE) <= 199, len(LINE)
 assert "\n" not in LINE
 assert "spike trap" in LINE and "respawn" in LINE
+assert LINE.startswith("\u2605\u2606\u2606\u2606\u2606")
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
